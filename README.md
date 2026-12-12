@@ -1,0 +1,2 @@
+# belajar
+gtau jg si
